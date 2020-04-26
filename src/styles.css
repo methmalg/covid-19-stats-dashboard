@@ -1,0 +1,7 @@
+/* You can add global styles to this file, and also import other style files */
+/*@import "~@angular/material/prebuilt-themes/purple-green.css";*/
+
+html, body { height: 100%; background-image: url("https://i.pinimg.com/originals/43/a9/70/43a970700f2b9622e8ed34f08b252b3b.jpg")}
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+button.mat-stroked-button {width:250px; align-content:flex-start}
+mat-card {height: 400px}
